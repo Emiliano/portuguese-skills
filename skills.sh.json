@@ -3,15 +3,22 @@
   "notGrouped": "bottom",
   "groupings": [
     {
-      "title": "Hybrid & São Paulo Register",
-      "description": "Skills offering both compression and register control with multiple modes",
+      "title": "São Paulo Compact",
+      "description": "Multi-mode PT-BR with controlled São Paulo register - 5 modes (A–E), English-language instructions, extensive reference docs",
       "skills": [
         "sao-paulo-compact"
       ]
     },
     {
+      "title": "Das Cavernas Compacto",
+      "description": "Alternative multi-mode PT-BR compression with Caveman-style brevity - Portuguese-first approach, same 5-mode system, currently in testing alongside São Paulo Compact",
+      "skills": [
+        "das-cavernas-compacto"
+      ]
+    },
+    {
       "title": "Paulistano",
-      "description": "Single-mode skills for São Paulo informal registers",
+      "description": "Single-mode focused skills for São Paulo accent at three intensity levels",
       "skills": [
         "paulistano-leve",
         "paulistano-compacto",
@@ -20,7 +27,7 @@
     },
     {
       "title": "Portuguese Formal & Neutral",
-      "description": "Skills for standard, neutral, or formal Portuguese",
+      "description": "Standard and formal Portuguese - for professional, legal, or neutral contexts",
       "skills": [
         "portugues-neutro-compacto",
         "portugues-formal"
@@ -28,7 +35,7 @@
     },
     {
       "title": "Compression",
-      "description": "Skill focusing on maximum brevity without regional register",
+      "description": "Maximum brevity in Portuguese - Caveman-style fragment compression for extreme conciseness, with a focus on Portuguese language structures",
       "skills": [
         "super-compacto"
       ]

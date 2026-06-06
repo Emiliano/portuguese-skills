@@ -9,11 +9,12 @@ By integrating the lessons from both reports, we designed a suite of skills that
 
 ## Skills in This Repository
 
-The package currently ships seven distinct skills.  Each skill lives in its own directory with a `SKILL.md` file containing the core instructions, an `agents/openai.yaml` file for UI metadata, and a `README.md` describing how and when to use the skill.  The skills are summarised below:
+The package currently ships eight distinct skills.  Each skill lives in its own directory with a `SKILL.md` file containing the core instructions, an `agents/openai.yaml` file for UI metadata, and a `README.md` describing how and when to use the skill.  The skills are summarised below:
 
 | Skill | Purpose |
 | --- | --- |
-| **sao‑paulo‑compact** | A multi‑mode skill that transforms text into compact Brazilian Portuguese with optional São Paulo flavour, peripheral markers, humour, or Caveman‑like brevity.  It provides a full register scale (Modes A–E) and intensity levels for precise control.  The skill comes with extensive reference documentation in the `references/` folder. |
+| **sao‑paulo‑compact** | A multi‑mode skill that transforms text into compact Brazilian Portuguese with optional São Paulo flavour, peripheral markers, humour, or Caveman‑like brevity.  It provides a full register scale (Modes A–E) and intensity levels for precise control.  The skill comes with extensive reference documentation in the `references/` folder. |
+| **das‑cavernas‑compacto** | An alternative multi‑mode skill with a Portuguese‑first approach, offering the same five‑mode system as sao‑paulo‑compact (Modes A–E) with Caveman‑style compression.  Currently in testing alongside São Paulo Compact.  Also includes reference documentation. |
 | **paulistano‑leve** | Produces concise PT‑BR with a light touch of São Paulo slang and moderate compression.  It is suitable for friendly work chat and casual technical replies where clarity matters. |
 | **paulistano‑compacto** | Applies strong compression and São Paulo slang without humour.  It uses selected slang terms to shorten expressions while always preserving technical nouns. |
 | **paulistano‑agressivo** | Delivers ultra‑compressed, stylised, humorous answers using heavier slang and playful tone.  Despite the humour, it never caricatures or replaces technical terms with slang. |
@@ -28,6 +29,20 @@ portuguese-skills/
 ├── README.md                   ← this document
 ├── skills.sh.json              ← grouping file for the skills.sh marketplace
 ├── sao-paulo-compact/          ← hybrid multi‑mode skill with references
+│   ├── README.md
+│   ├── SKILL.md
+│   ├── agents/
+│   │   └── openai.yaml
+│   └── references/
+│       ├── compression-rules.md
+│       ├── register-levels.md
+│       ├── slang-glossary.md
+│       ├── preservation-rules.md
+│       ├── safety-and-respect.md
+│       ├── cultural-map.md
+│       ├── examples.md
+│       └── evaluation-rubric.md
+├── das-cavernas-compacto/      ← hybrid multi‑mode skill with references
 │   ├── README.md
 │   ├── SKILL.md
 │   ├── agents/
@@ -67,14 +82,15 @@ portuguese-skills/
     └── agents/openai.yaml
 ```
 
-The **`sao-paulo-compact`** skill’s `references/` directory contains detailed documentation on compression rules, register levels, slang governance, preservation rules, safety and respect guidelines, cultural reference policy, examples, and evaluation rubric.  These documents are primarily for development and evaluation; the skill itself loads only the core instructions from `SKILL.md` at runtime.
+Both **`sao-paulo-compact`** and **`das-cavernas-compacto`** skills include `references/` directories containing detailed documentation on compression rules, register levels, slang governance, preservation rules, safety and respect guidelines, cultural reference policy, examples, and evaluation rubric.  These documents are primarily for development and evaluation; the skills themselves load only the core instructions from `SKILL.md` at runtime.
 
 ## Skills.sh Grouping
 
 The file `skills.sh.json` organises the skills into groups for display on the [skills.sh](https://skills.sh/) marketplace.  It follows the [skills.sh schema](https://skills.sh/schemas/skills.sh.schema.json) and defines categories with titles, descriptions, and lists of skill names.  The categories reflect the kinds of registers and compression available:
 
-* **Hybrid & São Paulo Register** – for the multi‑mode `sao‑paulo‑compact` skill, which offers both compression and register control.
-* **Paulistano** – for the three São Paulo‑flavoured single‑mode skills (`paulistano‑leve`, `paulistano‑compacto`, `paulistano‑agressivo`).  These are lighter‑weight alternatives to the hybrid skill when you only need a specific intensity.
+* **São Paulo Compact** – for the multi‑mode `sao‑paulo‑compact` skill with English‑language instructions, offering both compression and register control.
+* **Das Cavernas Compacto** – for the alternative multi‑mode `das‑cavernas‑compacto` skill with Portuguese‑first approach, currently in testing alongside São Paulo Compact.
+* **Paulistano** – for the three São Paulo‑flavoured single‑mode skills (`paulistano‑leve`, `paulistano‑compacto`, `paulistano‑agressivo`).  These are lighter‑weight alternatives to the hybrid skills when you only need a specific intensity.
 * **Portuguese Formal & Neutral** – for standard and formal skills (`portugues‑neutro‑compacto`, `portugues‑formal`).
 * **Compression** – for the `super‑compacto` skill that maximises brevity without adding regional markers.
 
@@ -87,12 +103,12 @@ The development of these skills was guided by the two research reports cited abo
 3. **Slang governance:** We curated a glossary of slang terms, categorised them by safety, and set limits on density and placement to avoid stereotyping or misuse.
 4. **Technical preservation:** We defined strict rules for leaving code, commands, identifiers, logs, Terraform/HCL, JSON/YAML, and error messages untouched.  These rules apply across all skills.
 5. **Safety guardrails:** We added guidelines to prevent class prejudice, racialised assumptions, fake authenticity, and crime‑coded language.  The skills downgrade to formal registers in sensitive contexts.
-6. **Reference documentation:** For the multi‑mode skill, we wrote detailed reference files with compression rules, register levels, slang glossary, preservation rules, safety/respect guidelines, cultural policy, examples, and evaluation rubric.  These documents support ongoing maintenance and human review.
+6. **Reference documentation:** For the multi‑mode skills, we wrote detailed reference files with compression rules, register levels, slang glossary, preservation rules, safety/respect guidelines, cultural policy, examples, and evaluation rubric.  These documents support ongoing maintenance and human review.
 7. **Grouping and metadata:** We provided per‑skill READMEs, `agents/openai.yaml` files for display metadata, and a `skills.sh.json` file to organise the skills into categories for easier discovery.
 
 ## Using These Skills
 
-1. Place the `portuguese-skills` directory (or its subfolders) into your agent’s skills directory.  The agent will automatically discover each skill via its `SKILL.md` metadata.
+1. Place the `portuguese-skills` directory (or its subfolders) into your agent's skills directory.  The agent will automatically discover each skill via its `SKILL.md` metadata.
 2. See the README in each skill folder for activation phrases and usage guidelines.  For example, to trigger the `paulistano‑compacto` skill you can ask: *“Responda no paulistano compacto”*.
 3. The `sao‑paulo‑compact` skill supports multiple modes; consult its README and reference files to select an appropriate intensity level.
 4. Use the `skills.sh.json` file when publishing your skills to the skills.sh marketplace to ensure they are grouped correctly.

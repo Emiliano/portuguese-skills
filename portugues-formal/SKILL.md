@@ -1,6 +1,10 @@
 ---
 name: portugues-formal
 description: rewrite or answer in formal portuguese with moderate compression and without slang. triggers when the user asks for formal portuguese or explicit politeness, such as “responda em português formal” or “estilo formal”.
+license: MIT
+metadata:
+  author: Emiliano
+  version: "1.0"
 ---
 
 # Português Formal

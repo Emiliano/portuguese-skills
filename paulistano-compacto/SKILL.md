@@ -1,6 +1,10 @@
 ---
 name: paulistano-compacto
 description: compress text or answers into condensed brazilian portuguese using intense são paulo slang and strong compression while preserving technical content. triggers when the user asks for paulistano slang or high compression, such as “responde no paulistano compacto”, “usa gírias paulistas”, “reduz tokens no estilo paulistano”, or similar phrases.
+license: MIT
+metadata:
+  author: Emiliano
+  version: "1.0"
 ---
 
 # Paulistano Compacto

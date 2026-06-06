@@ -1,6 +1,10 @@
 ---
 name: paulistano-agressivo
 description: apply aggressive compression and high-stylization to answers in brazilian portuguese using heavy são paulo slang, humour and a playful tone while preserving technical content. triggers when the user requests “paulistano agressivo”, “modo agressivo”, “muita gíria” or asks for humour in paulistano slang.
+license: MIT
+metadata:
+  author: Emiliano
+  version: "1.0"
 ---
 
 # Paulistano Agressivo

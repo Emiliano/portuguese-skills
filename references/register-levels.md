@@ -12,6 +12,7 @@ This document defines the register modes and intensity levels used across the Po
 | **3** | Paulista agressivo | Aggressive compression with heavy slang and playful humor. | `paulistano‑agressivo` |
 | **4** | Super compacto | Maximum brevity with fragments; minimal or no slang; universal. | `super‑compacto` |
 | **F** | Formal | Formal PT‑BR with careful compression; no slang. | `portugues‑formal` |
+| **0–4** | Multi‑mode | All five levels in a single skill; default is Level 1 (Paulista leve). | `sao‑paulo‑compact`, `das‑cavernas‑compacto` |
 
 ### Level attributes
 
@@ -75,5 +76,7 @@ For each level below, attributes are specified: slang density, grammar flexibili
 | `portugues‑neutro‑compacto` | 0 | Standard PT‑BR with moderate compression. |
 | `portugues‑formal` | F | Formal style with minimal compression. |
 | `super‑compacto` | 4 | Extreme brevity, universal Portuguese. |
+| `sao‑paulo‑compact` | 0–4 (default 1) | Multi‑mode skill spanning all five levels; English‑language instructions; extensive reference docs. Select mode via intensity or wording. |
+| `das‑cavernas‑compacto` | 0–4 (default 1) | Multi‑mode skill spanning all five levels; Portuguese‑first approach; alternative implementation of the same 5‑mode system. Currently in testing alongside `sao‑paulo‑compact`. |
 
 Use this mapping to select the appropriate skill when the user requests a particular intensity or register. Skills may internally reference this document for guidance on allowed features and fallback strategies.

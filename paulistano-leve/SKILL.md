@@ -1,6 +1,10 @@
 ---
 name: paulistano-leve
 description: provide concise answers in brazilian portuguese with light são paulo slang and moderate compression while preserving technical content. triggers when the user asks for a light paulistano register or “leve”, “modo paulista leve”, “bem paulista mas suave”, or similar phrases.
+license: MIT
+metadata:
+  author: Emiliano
+  version: "1.0"
 ---
 
 # Paulistano Leve

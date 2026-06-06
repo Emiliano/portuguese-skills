@@ -1,6 +1,10 @@
 ---
 name: super-compacto
 description: maximize compression of text or answers in portuguese by removing filler, pleasantries, and redundant words while preserving technical content. triggers when the user requests “super compacto”, “máxima compressão”, “modo ultra compacto” or asks for caveman-like brevity in portuguese.
+license: MIT
+metadata:
+  author: Emiliano
+  version: "1.0"
 ---
 
 # Super Compacto

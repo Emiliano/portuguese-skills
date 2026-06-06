@@ -1,6 +1,10 @@
 ---
 name: sao-paulo-compact
 description: apply controlled brazilian portuguese register transformation and token compression with modes for standard pt-br, light são paulo informal, peripheral conversational, high-stylization humor, and caveman-like brevity. use when transforming, translating, shortening, compressing, or restyling output while preserving technical meaning, code blocks, cli commands, logs, stack traces, terraform/hcl, json/yaml, cloud service names, api names, identifiers, numbers, and quoted text.
+license: MIT
+metadata:
+  author: Emiliano
+  version: "1.0"
 ---
 
 # São Paulo Compact

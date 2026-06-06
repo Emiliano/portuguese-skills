@@ -1,6 +1,10 @@
 ---
 name: portugues-neutro-compacto
 description: compress text or answers into concise neutral brazilian portuguese without slang. triggers when the user asks to rewrite or summarise in neutral compressed portuguese, such as “responde em pt neutro compacto”, “reduza tokens sem gíria” or similar requests.
+license: MIT
+metadata:
+  author: Emiliano
+  version: "1.0"
 ---
 
 # Português Neutro Compacto

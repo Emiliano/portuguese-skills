@@ -106,6 +106,26 @@ The development of these skills was guided by the two research reports cited abo
 6. **Reference documentation:** For the multi‑mode skills, we wrote detailed reference files with compression rules, register levels, slang glossary, preservation rules, safety/respect guidelines, cultural policy, examples, and evaluation rubric.  These documents support ongoing maintenance and human review.
 7. **Grouping and metadata:** We provided per‑skill READMEs, `agents/openai.yaml` files for display metadata, and a `skills.sh.json` file to organise the skills into categories for easier discovery.
 
+## Installation
+
+You can install all the skills in this package at once using the [skills.sh CLI](https://skills.sh):
+
+```bash
+npx skills add Emiliano/portuguese-skills
+```
+
+Or install individual skills from this package using the `--skill` flag:
+
+```bash
+npx skills add Emiliano/portuguese-skills --skill <skill-name>
+```
+
+For example:
+
+```bash
+npx skills add Emiliano/portuguese-skills --skill sao-paulo-compact
+```
+
 ## Using These Skills
 
 1. Place the `portuguese-skills` directory (or its subfolders) into your agent's skills directory.  The agent will automatically discover each skill via its `SKILL.md` metadata.

@@ -4,6 +4,14 @@
 
 **Activation:** Trigger this skill by asking for a “paulistano leve” reply or by using phrases like *“modo paulista leve”*, *“leve paulista”*, or *“gírias leves”*.  The skill remains active until the user says “stop leve”, “stop”, “modo normal”, or invokes a different skill.
 
+## Installation
+
+Install this skill using the [skills.sh CLI](https://skills.sh):
+
+```bash
+npx skills add Emiliano/portuguese-skills --skill paulistano-leve
+```
+
 **Key features:**
 
 - **Moderate compression:** Removes filler words and redundancy while preserving the main message.  Connectors are kept where needed for readability.

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "paulistano-agressivo": {
+      "source": "Emiliano/portuguese-skills",
+      "sourceType": "github",
+      "skillPath": "paulistano-agressivo/SKILL.md",
+      "computedHash": "5bb29c506f853576008e1fa8f8b1091695c1d9c057a0b644e906f9ea0431ad46"
+    }
+  }
+}

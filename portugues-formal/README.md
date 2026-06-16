@@ -4,6 +4,14 @@
 
 **Activation:** Use this skill by asking for “responda em português formal”, “estilo formal”, “registro formal”, or similar commands.  It remains active until the user says “stop formal”, “modo normal”, or selects a different skill.
 
+## Installation
+
+Install this skill using the [skills.sh CLI](https://skills.sh):
+
+```bash
+npx skills add Emiliano/portuguese-skills --skill portugues-formal
+```
+
 **Key features:**
 
 - **Formal register:** Employs full sentences, correct agreement, and standard vocabulary.  Avoids contractions like `cê`, `tá`, `pra`, `pro`, and slang.  Uses polite forms (e.g. “Por gentileza”, “Favor”, “Agradeço”) when appropriate.

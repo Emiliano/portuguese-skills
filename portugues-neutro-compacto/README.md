@@ -4,6 +4,14 @@
 
 **Activation:** Activate by requesting a “pt neutro compacto” answer or saying “resumo em português”, “mais curto e claro”, “modo neutro”, or similar phrases.  The skill stays active until the user says “stop neutro”, “modo normal”, or selects a different skill.
 
+## Installation
+
+Install this skill using the [skills.sh CLI](https://skills.sh):
+
+```bash
+npx skills add Emiliano/portuguese-skills --skill portugues-neutro-compacto
+```
+
 **Key features:**
 
 - **Neutral register:** Uses standard Portuguese grammar with no regional slang or colloquialisms.  Contractions like `pra`, `pro`, `tá`, and `a gente` may appear sparingly but never dominate.

@@ -4,6 +4,14 @@
 
 **Activation:** Trigger this skill by asking for “paulistano agressivo”, “modo agressivo”, “bastante gíria”, “engraçado estilo paulista”, or similar phrases.  Once active, it continues until the user says “stop agressivo”, “stop paulistano agressivo”, “modo normal”, or selects a different skill.
 
+## Installation
+
+Install this skill using the [skills.sh CLI](https://skills.sh):
+
+```bash
+npx skills add Emiliano/portuguese-skills --skill paulistano-agressivo
+```
+
 **Key features:**
 
 - **Aggressive compression:** Removes filler, formalities, and repetition.  Frequently uses fragments and arrows (`->`) for cause/effect.  When actions could be unsafe, the skill will expand and tone down humour.

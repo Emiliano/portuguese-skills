@@ -4,6 +4,14 @@
 
 **Activation:** Trigger this skill by asking for “super compacto”, “máxima compressão”, “modo ultra compacto”, or similar.  The skill continues until the user says “stop super compacto”, “stop”, “modo normal”, or selects another skill.
 
+## Installation
+
+Install this skill using the [skills.sh CLI](https://skills.sh):
+
+```bash
+npx skills add Emiliano/portuguese-skills --skill super-compacto
+```
+
 **Key features:**
 
 - **Extreme brevity:** Cuts all greetings, courtesies, filler words, and hedges.  Leads with the core action or conclusion.  Frequently uses fragments and lists to sequence steps or causes (e.g. `Token sem scope -> API retorna 403`).

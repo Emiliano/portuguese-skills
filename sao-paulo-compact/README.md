@@ -91,6 +91,14 @@ linked from the main skill file.  These documents include:
 
 Please consult these references for deeper guidance when applying the skill.
 
+## Installation
+
+Install this skill using the [skills.sh CLI](https://skills.sh):
+
+```bash
+npx skills add Emiliano/portuguese-skills --skill sao-paulo-compact
+```
+
 ## Using the Skill
 
 When installed into an agent, the skill is triggered when the user asks to

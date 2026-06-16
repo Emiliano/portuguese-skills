@@ -4,6 +4,14 @@
 
 **Activation:** Invoke this skill with phrases like *“paulistano compacto”*, *“mais gírias”*, *“reduz tokens paulista”*, or *“modo paulistano compacto”*.  It persists until the user says “stop paulistano”, “stop”, “modo normal”, or requests another skill.
 
+## Installation
+
+Install this skill using the [skills.sh CLI](https://skills.sh):
+
+```bash
+npx skills add Emiliano/portuguese-skills --skill paulistano-compacto
+```
+
 **Key features:**
 
 - **Strong compression:** Aggressively removes filler, pleasantries, hedges, and redundant phrases.  It may use fragments and cause/effect arrows (`->`) when relationships are obvious.

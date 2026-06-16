@@ -12,6 +12,14 @@
 
 The skill persists until the user says “stop”, “stop sao‑paulo compact”, “modo normal”, “sem modo”, “responde normal”, or picks another skill.
 
+## Installation
+
+Install this skill using the [skills.sh CLI](https://skills.sh):
+
+```bash
+npx skills add Emiliano/portuguese-skills --skill das-cavernas-compacto
+```
+
 **Key features:**
 
 - **Multiple modes:** Five modes (A–E) mapped to intensity levels (0–4) control the amount of slang, humour, and compression:
